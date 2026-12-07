@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Header from "./Header";
 import Item from "./Item";
 
@@ -23,15 +23,25 @@ import {
 
 import "./App.css";
 
+const initialData = [
+  { id: 4, name: "Apple", done: false },
+  { id: 3, name: "Banana", done: true },
+  { id: 2, name: "Orange", done: false },
+  { id: 1, name: "Lemon", done: false },
+];
+
 export default function App() {
   const inputRef = useRef(null);
 
-  const [data, setData] = useState([
-    { id: 4, name: "Apple", done: false },
-    { id: 3, name: "Banana", done: true },
-    { id: 2, name: "Orange", done: false },
-    { id: 1, name: "Lemon", done: false },
-  ]);
+  const [data, setData] = useState(() => {
+    const savedData = localStorage.getItem("taskflow-tasks");
+
+    return savedData ? JSON.parse(savedData) : initialData;
+  });
+
+  useEffect(() => {
+    localStorage.setItem("taskflow-tasks", JSON.stringify(data));
+  }, [data]);
 
   const activeTasks = data.filter((item) => !item.done);
   const completedTasks = data.filter((item) => item.done);
