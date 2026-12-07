@@ -30,7 +30,7 @@ git clone https://github.com/kyawzin0-7-1/Todo-App.git
 ### 2. Navigate to the project directory
 
 ```bash
-cd YOUR_PROJECT_NAME
+cd Todo-App
 ```
 
 ### 3. Install dependencies
