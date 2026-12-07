@@ -1,16 +1,64 @@
-# React + Vite
+# TaskFlow – Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and modern Todo application built with React and Material UI. TaskFlow helps users organize daily tasks, track their progress, and stay productive with a simple and intuitive interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add new tasks
+- Mark tasks as completed
+- Undo completed tasks
+- Delete tasks
+- Display active and completed task counts
+- Dark mode and light mode
+- Responsive user interface
 
-## React Compiler
+## Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** – UI development
+- **Vite** – Development environment and build tool
+- **Material UI (MUI)** – UI components and icons
+- **CSS** – Custom styling
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/kyawzin0-7-1/Todo-App.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd YOUR_PROJECT_NAME
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the application.
+
+## Project Structure
+
+```text
+src/
+├── App.jsx
+├── App.css
+├── AppProvider.jsx
+├── Header.jsx
+├── Item.jsx
+└── main.jsx
+```
+
+## Author
+
+Created as a React learning project.
